@@ -1,0 +1,116 @@
+{
+  "timestamp": "2026-01-01 15:27:34.367736",
+  "method_performance": {
+    "Rule-based": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "confusion_matrix": [
+        [
+          6,
+          0
+        ],
+        [
+          0,
+          11
+        ]
+      ]
+    },
+    "ML-based": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "confusion_matrix": [
+        [
+          6,
+          0
+        ],
+        [
+          0,
+          11
+        ]
+      ]
+    },
+    "LLM-based": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "confusion_matrix": [
+        [
+          6,
+          0
+        ],
+        [
+          0,
+          11
+        ]
+      ]
+    },
+    "Hybrid": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "confusion_matrix": [
+        [
+          6,
+          0
+        ],
+        [
+          0,
+          11
+        ]
+      ]
+    }
+  },
+  "per_method_results": {
+    "rule": [
+      {
+        "email_type": "financial",
+        "actual": 1,
+        "predicted": 1,
+        "risk_score": 8,
+        "reasons": [
+          "Suspicious keyword in subject: urgent",
+          "Suspicious keyword in subject: account",
+          "Suspicious keyword in subject: suspend",
+          "Suspicious phrase in body: click here",
+          "Suspicious phrase in body: login",
+          "Contains URLs",
+          "Suspicious sender domain: paypal-verification.ml"
+        ]
+      }
+    ],
+    "ml": [
+      {
+        "email_type": "financial",
+        "actual": 1,
+        "predicted": 1,
+        "confidence": 0.9572987875175644
+      }
+    ],
+    "llm": [
+      {
+        "email_type": "financial",
+        "actual": 1,
+        "predicted": 1,
+        "confidence": 0.95
+      }
+    ],
+    "hybrid": [
+      {
+        "email_type": "financial",
+        "actual": 1,
+        "predicted": 1,
+        "confidence": 0.969099595839188,
+        "rule_contribution": 1.0,
+        "ml_contribution": 0.9572987875175644,
+        "llm_contribution": 0.95
+      }
+    ]
+  },
+  "per_email_results": {}
+}

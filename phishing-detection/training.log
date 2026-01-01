@@ -1,0 +1,393 @@
+2025-12-30 10:50:25,417 - INFO - 开始执行钓鱼邮件检测模型训练
+2025-12-30 10:50:25,419 - INFO - 参数: Namespace(model_type='traditional', dataset='human-generated', epochs=3, batch_size=16, learning_rate=2e-05, output_dir='model/checkpoints')
+2025-12-30 10:50:25,473 - INFO - 成功加载 human-generated 数据集
+2025-12-30 10:50:25,474 - INFO - 正常邮件数量: 1000, 钓鱼邮件数量: 1000
+2025-12-30 10:50:25,474 - INFO - 开始训练传统机器学习模型...
+2025-12-30 10:50:25,475 - INFO - 开始提取传统模型的特征...
+2025-12-30 10:50:25,848 - ERROR - 训练过程中出现错误: 'int' object has no attribute 'split'
+2025-12-30 10:57:18,177 - INFO - 开始执行钓鱼邮件检测模型训练
+2025-12-30 10:57:18,178 - INFO - 参数: Namespace(model_type='traditional', dataset='human-generated', epochs=3, batch_size=16, learning_rate=2e-05, output_dir='model/checkpoints')
+2025-12-30 10:57:18,247 - INFO - 成功加载 human-generated 数据集
+2025-12-30 10:57:18,248 - INFO - 正常邮件数量: 1000, 钓鱼邮件数量: 1000
+2025-12-30 10:57:18,248 - INFO - 开始训练传统机器学习模型...
+2025-12-30 10:57:18,248 - INFO - 开始提取传统模型的特征...
+2025-12-30 10:57:18,248 - ERROR - 训练过程中出现错误: 'FeatureExtractor' object has no attribute 'extract_features_from_dataframe'
+2025-12-30 11:26:01,884 - INFO - 开始执行钓鱼邮件检测模型训练
+2025-12-30 11:26:01,885 - INFO - 参数: Namespace(model_type='hybrid', dataset='human-generated', epochs=3, batch_size=16, learning_rate=2e-05, output_dir='model/checkpoints')
+2025-12-30 11:26:01,939 - INFO - 成功加载 human-generated 数据集
+2025-12-30 11:26:01,940 - INFO - 正常邮件数量: 1000, 钓鱼邮件数量: 1000
+2025-12-30 11:26:01,940 - INFO - 开始训练传统机器学习模型...
+2025-12-30 11:26:01,940 - INFO - 开始提取传统模型的特征...
+2025-12-30 11:26:01,941 - ERROR - 训练过程中出现错误: 'FeatureExtractor' object has no attribute '_extract_single_url_features'
+2025-12-30 11:30:24,544 - INFO - 开始执行钓鱼邮件检测模型训练
+2025-12-30 11:30:24,544 - INFO - 参数: Namespace(model_type='hybrid', dataset='human-generated', epochs=3, batch_size=16, learning_rate=2e-05, output_dir='model/checkpoints')
+2025-12-30 11:30:24,594 - INFO - 成功加载 human-generated 数据集
+2025-12-30 11:30:24,595 - INFO - 正常邮件数量: 1000, 钓鱼邮件数量: 1000
+2025-12-30 11:30:24,595 - INFO - 开始训练传统机器学习模型...
+2025-12-30 11:30:24,595 - INFO - 开始提取传统模型的特征...
+2025-12-30 11:30:24,598 - ERROR - 训练过程中出现错误: maximum recursion depth exceeded while calling a Python object
+2025-12-30 11:43:24,449 - INFO - 开始执行钓鱼邮件检测模型训练
+2025-12-30 11:43:24,450 - INFO - 参数: Namespace(model_type='hybrid', dataset='human-generated', epochs=3, batch_size=16, learning_rate=2e-05, output_dir='model/checkpoints')
+2025-12-30 11:43:24,517 - INFO - 成功加载 human-generated 数据集
+2025-12-30 11:43:24,517 - INFO - 正常邮件数量: 1000, 钓鱼邮件数量: 1000
+2025-12-30 11:43:24,518 - INFO - 开始训练传统机器学习模型...
+2025-12-30 11:43:24,518 - INFO - 开始提取传统模型的特征...
+2025-12-30 11:43:24,520 - ERROR - 训练过程中出现错误: maximum recursion depth exceeded while calling a Python object
+2025-12-30 11:59:32,379 - INFO - 开始执行钓鱼邮件检测模型训练
+2025-12-30 11:59:32,380 - INFO - 参数: Namespace(model_type='hybrid', dataset='human-generated', epochs=3, batch_size=16, learning_rate=2e-05, output_dir='model/checkpoints')
+2025-12-30 11:59:32,429 - INFO - 成功加载 human-generated 数据集
+2025-12-30 11:59:32,430 - INFO - 正常邮件数量: 1000, 钓鱼邮件数量: 1000
+2025-12-30 11:59:32,430 - INFO - 开始训练传统机器学习模型...
+2025-12-30 11:59:32,430 - INFO - 开始提取传统模型的特征...
+2025-12-30 11:59:32,431 - ERROR - 训练过程中出现错误: 'FeatureExtractor' object has no attribute 'extract_features_from_dataframe'
+2025-12-30 13:00:05,713 - INFO - 开始执行钓鱼邮件检测模型训练
+2025-12-30 13:00:05,716 - INFO - 参数: Namespace(model_type='hybrid', dataset='human-generated', epochs=3, batch_size=16, learning_rate=2e-05, output_dir='model/checkpoints')
+2025-12-30 13:00:05,773 - INFO - 成功加载 human-generated 数据集
+2025-12-30 13:00:05,773 - INFO - 正常邮件数量: 1000, 钓鱼邮件数量: 1000
+2025-12-30 13:00:05,773 - INFO - 开始训练传统机器学习模型...
+2025-12-30 13:00:05,774 - INFO - 开始提取传统模型的特征...
+2025-12-30 13:00:06,308 - ERROR - 训练过程中出现错误: 'float' object has no attribute 'lower'
+2025-12-30 13:04:57,171 - INFO - 开始执行钓鱼邮件检测模型训练
+2025-12-30 13:04:57,172 - INFO - 参数: Namespace(model_type='hybrid', dataset='human-generated', epochs=3, batch_size=16, learning_rate=2e-05, output_dir='model/checkpoints')
+2025-12-30 13:04:57,222 - INFO - 成功加载 human-generated 数据集
+2025-12-30 13:04:57,222 - INFO - 正常邮件数量: 1000, 钓鱼邮件数量: 1000
+2025-12-30 13:04:57,223 - INFO - 开始训练传统机器学习模型...
+2025-12-30 13:04:57,223 - INFO - 开始提取传统模型的特征...
+2025-12-30 13:04:57,703 - ERROR - 训练过程中出现错误: 'float' object has no attribute 'count'
+2025-12-30 13:08:18,326 - INFO - 开始执行钓鱼邮件检测模型训练
+2025-12-30 13:08:18,326 - INFO - 参数: Namespace(model_type='hybrid', dataset='human-generated', epochs=3, batch_size=16, learning_rate=2e-05, output_dir='model/checkpoints')
+2025-12-30 13:08:18,377 - INFO - 成功加载 human-generated 数据集
+2025-12-30 13:08:18,377 - INFO - 正常邮件数量: 1000, 钓鱼邮件数量: 1000
+2025-12-30 13:08:18,378 - INFO - 开始训练传统机器学习模型...
+2025-12-30 13:08:18,378 - INFO - 开始提取传统模型的特征...
+2025-12-30 13:08:18,849 - ERROR - 训练过程中出现错误: 'float' object is not iterable
+2025-12-30 13:12:32,272 - INFO - 开始执行钓鱼邮件检测模型训练
+2025-12-30 13:12:32,272 - INFO - 参数: Namespace(model_type='hybrid', dataset='human-generated', epochs=3, batch_size=16, learning_rate=2e-05, output_dir='model/checkpoints')
+2025-12-30 13:12:32,330 - INFO - 成功加载 human-generated 数据集
+2025-12-30 13:12:32,330 - INFO - 正常邮件数量: 1000, 钓鱼邮件数量: 1000
+2025-12-30 13:12:32,330 - INFO - 开始训练传统机器学习模型...
+2025-12-30 13:12:32,331 - INFO - 开始提取传统模型的特征...
+2025-12-30 13:12:33,043 - INFO - 特征提取完成，总样本数: 2000
+2025-12-30 13:12:33,044 - INFO - 特征维度: 19
+2025-12-30 13:12:33,044 - INFO - 开始训练传统机器学习模型...
+2025-12-30 13:12:33,334 - INFO - 传统模型训练完成，准确率: 0.9450
+2025-12-30 13:12:33,334 - INFO - 模型已保存到: model/checkpoints\traditional_model.pkl
+2025-12-30 13:12:33,335 - INFO - 传统模型训练结果: {'accuracy': 0.945, 'classification_report': {'0': {'precision': 0.9783783783783784, 'recall': 0.9095477386934674, 'f1-score': 0.9427083333333334, 'support': 199.0}, '1': {'precision': 0.9162790697674419, 'recall': 0.9800995024875622, 'f1-score': 0.9471153846153845, 'support': 201.0}, 'accuracy': 0.945, 'macro avg': {'precision': 0.9473287240729101, 'recall': 0.9448236205905147, 'f1-score': 0.9449118589743589, 'support': 400.0}, 'weighted avg': {'precision': 0.9471734758013828, 'recall': 0.945, 'f1-score': 0.9449228766025641, 'support': 400.0}}}
+2025-12-30 13:12:33,335 - INFO - 开始训练大语言模型...
+2025-12-30 13:12:33,335 - INFO - 开始训练大语言模型...
+2025-12-30 13:12:43,376 - WARNING - '(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-uncased/resolve/main/tokenizer_config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) at 0x2a10d8aac50>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: cc3ee4d8-0fc9-493f-b755-3a3596a30265)')' thrown while requesting HEAD https://huggingface.co/bert-base-uncased/resolve/main/tokenizer_config.json
+2025-12-30 13:12:43,377 - WARNING - Retrying in 1s [Retry 1/5].
+2025-12-30 13:12:54,387 - WARNING - '(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-uncased/resolve/main/tokenizer_config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) at 0x2a10d8aafb0>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: 4d62e3b5-227a-4e53-86c5-c00c4f0f3707)')' thrown while requesting HEAD https://huggingface.co/bert-base-uncased/resolve/main/tokenizer_config.json
+2025-12-30 13:12:54,388 - WARNING - Retrying in 2s [Retry 2/5].
+2025-12-30 13:13:06,397 - WARNING - '(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-uncased/resolve/main/tokenizer_config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) at 0x2a10d8ab2b0>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: 67bdef51-663a-4f32-ac24-f75b36147cb4)')' thrown while requesting HEAD https://huggingface.co/bert-base-uncased/resolve/main/tokenizer_config.json
+2025-12-30 13:13:06,398 - WARNING - Retrying in 4s [Retry 3/5].
+2025-12-30 13:13:20,468 - WARNING - '(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-uncased/resolve/main/tokenizer_config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) at 0x2a10d8a8ac0>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: 454c6219-9384-452c-ae23-de3c83613e04)')' thrown while requesting HEAD https://huggingface.co/bert-base-uncased/resolve/main/tokenizer_config.json
+2025-12-30 13:13:20,469 - WARNING - Retrying in 8s [Retry 4/5].
+2025-12-30 13:13:38,480 - WARNING - '(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-uncased/resolve/main/tokenizer_config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) at 0x2a10d8aa020>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: 65c11373-c418-4161-adbb-585ae0317813)')' thrown while requesting HEAD https://huggingface.co/bert-base-uncased/resolve/main/tokenizer_config.json
+2025-12-30 13:13:38,481 - WARNING - Retrying in 8s [Retry 5/5].
+2025-12-30 13:13:56,491 - WARNING - '(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-uncased/resolve/main/tokenizer_config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) at 0x2a10d8a9870>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: d9bd2a46-0856-489a-9f65-d5795bbd0bc6)')' thrown while requesting HEAD https://huggingface.co/bert-base-uncased/resolve/main/tokenizer_config.json
+2025-12-30 13:14:06,500 - WARNING - '(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-uncased/resolve/main/config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) at 0x2a10d8aada0>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: c482c6af-7d95-43b1-ab54-42359f577958)')' thrown while requesting HEAD https://huggingface.co/bert-base-uncased/resolve/main/config.json
+2025-12-30 13:14:06,501 - WARNING - Retrying in 1s [Retry 1/5].
+2025-12-30 13:14:17,522 - WARNING - '(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-uncased/resolve/main/config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) at 0x2a10d8aa800>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: 3ae2e69e-ac04-4793-a45a-8e24887e6edc)')' thrown while requesting HEAD https://huggingface.co/bert-base-uncased/resolve/main/config.json
+2025-12-30 13:14:17,523 - WARNING - Retrying in 2s [Retry 2/5].
+2025-12-30 13:14:29,533 - WARNING - '(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-uncased/resolve/main/config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) at 0x2a10d980730>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: b7178498-7ab4-452f-a7b7-7acfd4648db6)')' thrown while requesting HEAD https://huggingface.co/bert-base-uncased/resolve/main/config.json
+2025-12-30 13:14:29,534 - WARNING - Retrying in 4s [Retry 3/5].
+2025-12-30 13:14:43,544 - WARNING - '(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-uncased/resolve/main/config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) at 0x2a10d980580>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: 05a8132e-30e3-40aa-93ee-ee0c013f57c1)')' thrown while requesting HEAD https://huggingface.co/bert-base-uncased/resolve/main/config.json
+2025-12-30 13:14:43,545 - WARNING - Retrying in 8s [Retry 4/5].
+2025-12-30 13:15:01,555 - WARNING - '(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-uncased/resolve/main/config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) at 0x2a10d9833a0>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: 0fdb54e6-0959-4b5f-9732-3ba687e12d1b)')' thrown while requesting HEAD https://huggingface.co/bert-base-uncased/resolve/main/config.json
+2025-12-30 13:15:01,556 - WARNING - Retrying in 8s [Retry 5/5].
+2025-12-30 13:15:19,565 - WARNING - '(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-uncased/resolve/main/config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) at 0x2a10d982740>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: 449cd74d-230b-4105-adf4-c740abb8395d)')' thrown while requesting HEAD https://huggingface.co/bert-base-uncased/resolve/main/config.json
+2025-12-30 13:15:19,566 - ERROR - 训练过程中出现错误: We couldn't connect to 'https://huggingface.co' to load this file, couldn't find it in the cached files and it looks like bert-base-uncased is not the path to a directory containing a file named config.json.
+Checkout your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.
+2025-12-30 13:48:30,218 - INFO - 开始执行钓鱼邮件检测模型训练
+2025-12-30 13:48:30,223 - INFO - 参数: Namespace(model_type='hybrid', dataset='human-generated', epochs=3, batch_size=16, learning_rate=2e-05, output_dir='model/checkpoints')
+2025-12-30 13:48:30,292 - INFO - 成功加载 human-generated 数据集
+2025-12-30 13:48:30,292 - INFO - 正常邮件数量: 1000, 钓鱼邮件数量: 1000
+2025-12-30 13:48:30,293 - INFO - 开始训练传统机器学习模型...
+2025-12-30 13:48:30,293 - INFO - 开始提取传统模型的特征...
+2025-12-30 13:48:30,839 - INFO - 特征提取完成，总样本数: 2000
+2025-12-30 13:48:30,840 - INFO - 特征维度: 19
+2025-12-30 13:48:30,840 - INFO - 开始训练传统机器学习模型...
+2025-12-30 13:48:31,109 - INFO - 传统模型训练完成，准确率: 0.9450
+2025-12-30 13:48:31,109 - INFO - 模型已保存到: model/checkpoints\traditional_model.pkl
+2025-12-30 13:48:31,110 - INFO - 传统模型训练结果: {'accuracy': 0.945, 'classification_report': {'0': {'precision': 0.9783783783783784, 'recall': 0.9095477386934674, 'f1-score': 0.9427083333333334, 'support': 199.0}, '1': {'precision': 0.9162790697674419, 'recall': 0.9800995024875622, 'f1-score': 0.9471153846153845, 'support': 201.0}, 'accuracy': 0.945, 'macro avg': {'precision': 0.9473287240729101, 'recall': 0.9448236205905147, 'f1-score': 0.9449118589743589, 'support': 400.0}, 'weighted avg': {'precision': 0.9471734758013828, 'recall': 0.945, 'f1-score': 0.9449228766025641, 'support': 400.0}}}
+2025-12-30 13:48:31,110 - INFO - 开始训练大语言模型...
+2025-12-30 13:48:31,111 - INFO - 开始训练大语言模型...
+2025-12-30 13:48:41,142 - WARNING - '(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-uncased/resolve/main/tokenizer_config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) at 0x281a56dd660>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: 1bbbc2fd-d492-40ad-972b-eace043b9698)')' thrown while requesting HEAD https://huggingface.co/bert-base-uncased/resolve/main/tokenizer_config.json
+2025-12-30 13:48:41,143 - WARNING - Retrying in 1s [Retry 1/5].
+2025-12-30 13:48:52,155 - WARNING - '(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-uncased/resolve/main/tokenizer_config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) at 0x281a56def50>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: c12e23a8-c5b9-462b-8f4d-b59f54a4179c)')' thrown while requesting HEAD https://huggingface.co/bert-base-uncased/resolve/main/tokenizer_config.json
+2025-12-30 13:48:52,156 - WARNING - Retrying in 2s [Retry 2/5].
+2025-12-30 13:49:04,161 - WARNING - '(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-uncased/resolve/main/tokenizer_config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) at 0x281a561a230>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: 54cdd566-03ec-4eae-afeb-2c5e98e52aa4)')' thrown while requesting HEAD https://huggingface.co/bert-base-uncased/resolve/main/tokenizer_config.json
+2025-12-30 13:49:04,162 - WARNING - Retrying in 4s [Retry 3/5].
+2025-12-30 13:49:18,171 - WARNING - '(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-uncased/resolve/main/tokenizer_config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) at 0x281a561a770>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: 8b53eb34-2ce5-4ae6-9ab4-d75f10032b55)')' thrown while requesting HEAD https://huggingface.co/bert-base-uncased/resolve/main/tokenizer_config.json
+2025-12-30 13:49:18,171 - WARNING - Retrying in 8s [Retry 4/5].
+2025-12-30 13:49:36,175 - WARNING - '(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-uncased/resolve/main/tokenizer_config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) at 0x281a561aa70>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: d2616b87-3093-4fab-a420-aad2c6e413c9)')' thrown while requesting HEAD https://huggingface.co/bert-base-uncased/resolve/main/tokenizer_config.json
+2025-12-30 13:49:36,176 - WARNING - Retrying in 8s [Retry 5/5].
+2025-12-30 13:49:54,179 - WARNING - '(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-uncased/resolve/main/tokenizer_config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) at 0x281a56dcdf0>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: 85763e61-5cce-4ba6-98f7-1c465e59c3ac)')' thrown while requesting HEAD https://huggingface.co/bert-base-uncased/resolve/main/tokenizer_config.json
+2025-12-30 13:50:04,190 - WARNING - '(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-uncased/resolve/main/config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) at 0x281a561a200>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: 6fe9e05d-199d-43b0-9d25-ea8b90f82bf0)')' thrown while requesting HEAD https://huggingface.co/bert-base-uncased/resolve/main/config.json
+2025-12-30 13:50:04,191 - WARNING - Retrying in 1s [Retry 1/5].
+2025-12-30 13:50:15,195 - WARNING - '(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-uncased/resolve/main/config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) at 0x281a5618610>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: 89310fad-ef42-42e9-b73e-3ab451445309)')' thrown while requesting HEAD https://huggingface.co/bert-base-uncased/resolve/main/config.json
+2025-12-30 13:50:15,197 - WARNING - Retrying in 2s [Retry 2/5].
+2025-12-30 13:50:27,200 - WARNING - '(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-uncased/resolve/main/config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) at 0x281a561ada0>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: da44f421-7ae2-427e-84c9-38069104e097)')' thrown while requesting HEAD https://huggingface.co/bert-base-uncased/resolve/main/config.json
+2025-12-30 13:50:27,201 - WARNING - Retrying in 4s [Retry 3/5].
+2025-12-30 13:50:41,210 - WARNING - '(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-uncased/resolve/main/config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) at 0x281a561b0a0>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: c8bf8d7a-98be-4f07-bd30-b1c8608dffe6)')' thrown while requesting HEAD https://huggingface.co/bert-base-uncased/resolve/main/config.json
+2025-12-30 13:50:41,211 - WARNING - Retrying in 8s [Retry 4/5].
+2025-12-30 13:50:59,221 - WARNING - '(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-uncased/resolve/main/config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) at 0x281a561b3a0>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: a1c264f9-4881-4048-a2b3-572b36c7fa28)')' thrown while requesting HEAD https://huggingface.co/bert-base-uncased/resolve/main/config.json
+2025-12-30 13:50:59,222 - WARNING - Retrying in 8s [Retry 5/5].
+2025-12-30 13:51:17,241 - WARNING - '(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-uncased/resolve/main/config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) at 0x281a561bcd0>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: a0c6a818-e0a0-497c-926c-82abd037b743)')' thrown while requesting HEAD https://huggingface.co/bert-base-uncased/resolve/main/config.json
+2025-12-30 13:51:17,242 - ERROR - 训练过程中出现错误: Failed to load tokenizer: We couldn't connect to 'https://huggingface.co' to load this file, couldn't find it in the cached files and it looks like bert-base-uncased is not the path to a directory containing a file named config.json.
+Checkout your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.
+2025-12-30 14:17:35,336 - INFO - 开始执行钓鱼邮件检测模型训练
+2025-12-30 14:17:35,337 - INFO - 参数: Namespace(model_type='hybrid', dataset='human-generated', epochs=3, batch_size=16, learning_rate=2e-05, output_dir='model/checkpoints')
+2025-12-30 14:17:35,397 - INFO - 成功加载 human-generated 数据集
+2025-12-30 14:17:35,397 - INFO - 正常邮件数量: 1000, 钓鱼邮件数量: 1000
+2025-12-30 14:17:35,398 - INFO - 开始训练传统机器学习模型...
+2025-12-30 14:17:35,398 - INFO - 开始提取传统模型的特征...
+2025-12-30 14:17:36,034 - INFO - 特征提取完成，总样本数: 2000
+2025-12-30 14:17:36,035 - INFO - 特征维度: 19
+2025-12-30 14:17:36,035 - INFO - 开始训练传统机器学习模型...
+2025-12-30 14:17:36,324 - INFO - 传统模型训练完成，准确率: 0.9450
+2025-12-30 14:17:36,324 - INFO - 模型已保存到: model/checkpoints\traditional_model.pkl
+2025-12-30 14:17:36,325 - INFO - 传统模型训练结果: {'accuracy': 0.945, 'classification_report': {'0': {'precision': 0.9783783783783784, 'recall': 0.9095477386934674, 'f1-score': 0.9427083333333334, 'support': 199.0}, '1': {'precision': 0.9162790697674419, 'recall': 0.9800995024875622, 'f1-score': 0.9471153846153845, 'support': 201.0}, 'accuracy': 0.945, 'macro avg': {'precision': 0.9473287240729101, 'recall': 0.9448236205905147, 'f1-score': 0.9449118589743589, 'support': 400.0}, 'weighted avg': {'precision': 0.9471734758013828, 'recall': 0.945, 'f1-score': 0.9449228766025641, 'support': 400.0}}}
+2025-12-30 14:17:36,326 - INFO - 开始训练大语言模型...
+2025-12-30 14:17:36,326 - INFO - 开始使用DeepSeek API进行钓鱼邮件检测...
+2025-12-30 14:17:36,421 - INFO - 训练样本数: 1600, 验证样本数: 400
+2025-12-30 14:17:36,423 - INFO - DeepSeek API检测完成，验证准确率: 0.0000
+2025-12-30 14:17:36,424 - INFO - LLM模型训练结果: {'final_loss': 0.0, 'accuracy': 0.0, 'validation_accuracy': 0.0}
+2025-12-30 14:17:36,424 - INFO - 混合模型训练完成！
+2025-12-30 14:17:36,425 - INFO - 传统模型和LLM模型均已训练并保存。
+2025-12-30 14:17:36,425 - INFO - 模型训练流程完成！
+2025-12-30 14:25:05,529 - INFO - 开始执行钓鱼邮件检测模型训练
+2025-12-30 14:25:05,530 - INFO - 参数: Namespace(model_type='hybrid', dataset='human-generated', epochs=3, batch_size=16, learning_rate=2e-05, output_dir='model/checkpoints')
+2025-12-30 14:25:05,578 - INFO - 成功加载 human-generated 数据集
+2025-12-30 14:25:05,578 - INFO - 正常邮件数量: 1000, 钓鱼邮件数量: 1000
+2025-12-30 14:25:05,578 - INFO - 开始训练传统机器学习模型...
+2025-12-30 14:25:05,579 - INFO - 开始提取传统模型的特征...
+2025-12-30 14:25:06,175 - INFO - 特征提取完成，总样本数: 2000
+2025-12-30 14:25:06,176 - INFO - 特征维度: 19
+2025-12-30 14:25:06,176 - INFO - 开始训练传统机器学习模型...
+2025-12-30 14:25:06,430 - INFO - 传统模型训练完成，准确率: 0.9450
+2025-12-30 14:25:06,430 - INFO - 模型已保存到: model/checkpoints\traditional_model.pkl
+2025-12-30 14:25:06,431 - INFO - 传统模型训练结果: {'accuracy': 0.945, 'classification_report': {'0': {'precision': 0.9783783783783784, 'recall': 0.9095477386934674, 'f1-score': 0.9427083333333334, 'support': 199.0}, '1': {'precision': 0.9162790697674419, 'recall': 0.9800995024875622, 'f1-score': 0.9471153846153845, 'support': 201.0}, 'accuracy': 0.945, 'macro avg': {'precision': 0.9473287240729101, 'recall': 0.9448236205905147, 'f1-score': 0.9449118589743589, 'support': 400.0}, 'weighted avg': {'precision': 0.9471734758013828, 'recall': 0.945, 'f1-score': 0.9449228766025641, 'support': 400.0}}}
+2025-12-30 14:25:06,431 - INFO - 开始训练大语言模型...
+2025-12-30 14:25:06,431 - INFO - 开始使用DeepSeek API进行钓鱼邮件检测...
+2025-12-30 14:25:06,502 - INFO - 训练样本数: 1600, 验证样本数: 400
+2025-12-30 14:25:06,503 - INFO - DeepSeek API检测完成，验证准确率: 0.0000
+2025-12-30 14:25:06,503 - INFO - LLM模型训练结果: {'final_loss': 0.0, 'accuracy': 0.0, 'validation_accuracy': 0.0}
+2025-12-30 14:25:06,504 - INFO - 混合模型训练完成！
+2025-12-30 14:25:06,504 - INFO - 传统模型和LLM模型均已训练并保存。
+2025-12-30 14:25:06,504 - INFO - 模型训练流程完成！
+2025-12-30 14:42:20,472 - INFO - 开始执行钓鱼邮件检测模型训练
+2025-12-30 14:42:20,472 - INFO - 参数: Namespace(model_type='hybrid', dataset='human-generated', epochs=3, batch_size=16, learning_rate=2e-05, output_dir='model/checkpoints')
+2025-12-30 14:42:20,526 - INFO - 成功加载 human-generated 数据集
+2025-12-30 14:42:20,526 - INFO - 正常邮件数量: 1000, 钓鱼邮件数量: 1000
+2025-12-30 14:42:20,526 - INFO - 开始训练传统机器学习模型...
+2025-12-30 14:42:20,526 - INFO - 开始提取传统模型的特征...
+2025-12-30 14:42:21,072 - INFO - 特征提取完成，总样本数: 2000
+2025-12-30 14:42:21,073 - INFO - 特征维度: 19
+2025-12-30 14:42:21,073 - INFO - 开始训练传统机器学习模型...
+2025-12-30 14:42:21,335 - INFO - 传统模型训练完成，准确率: 0.9450
+2025-12-30 14:42:21,336 - INFO - 模型已保存到: model/checkpoints\traditional_model.pkl
+2025-12-30 14:42:21,336 - INFO - 传统模型训练结果: {'accuracy': 0.945, 'classification_report': {'0': {'precision': 0.9783783783783784, 'recall': 0.9095477386934674, 'f1-score': 0.9427083333333334, 'support': 199.0}, '1': {'precision': 0.9162790697674419, 'recall': 0.9800995024875622, 'f1-score': 0.9471153846153845, 'support': 201.0}, 'accuracy': 0.945, 'macro avg': {'precision': 0.9473287240729101, 'recall': 0.9448236205905147, 'f1-score': 0.9449118589743589, 'support': 400.0}, 'weighted avg': {'precision': 0.9471734758013828, 'recall': 0.945, 'f1-score': 0.9449228766025641, 'support': 400.0}}}
+2025-12-30 14:42:21,336 - INFO - 开始训练大语言模型...
+2025-12-30 14:42:21,336 - INFO - 开始使用DeepSeek API进行钓鱼邮件检测...
+2025-12-30 14:42:21,542 - INFO - 训练样本数: 1600, 验证样本数: 400
+2025-12-30 14:42:21,543 - INFO - DeepSeek API检测完成，验证准确率: 0.0000
+2025-12-30 14:42:21,546 - INFO - LLM模型训练结果: {'final_loss': 0.0, 'accuracy': 0.0, 'validation_accuracy': 0.0}
+2025-12-30 14:42:21,546 - INFO - 混合模型训练完成！
+2025-12-30 14:42:21,546 - INFO - 传统模型和LLM模型均已训练并保存。
+2025-12-30 14:42:21,546 - INFO - 模型训练流程完成！
+2025-12-30 14:50:34,917 - INFO - 开始执行钓鱼邮件检测模型训练
+2025-12-30 14:50:34,918 - INFO - 参数: Namespace(model_type='hybrid', dataset='human-generated', epochs=3, batch_size=16, learning_rate=2e-05, output_dir='model/checkpoints')
+2025-12-30 14:50:34,971 - INFO - 成功加载 human-generated 数据集
+2025-12-30 14:50:34,971 - INFO - 正常邮件数量: 1000, 钓鱼邮件数量: 1000
+2025-12-30 14:50:34,972 - INFO - 开始训练传统机器学习模型...
+2025-12-30 14:50:34,972 - INFO - 开始提取传统模型的特征...
+2025-12-30 14:50:35,515 - INFO - 特征提取完成，总样本数: 2000
+2025-12-30 14:50:35,515 - INFO - 特征维度: 19
+2025-12-30 14:50:35,516 - INFO - 开始训练传统机器学习模型...
+2025-12-30 14:50:35,777 - INFO - 传统模型训练完成，准确率: 0.9450
+2025-12-30 14:50:35,777 - INFO - 模型已保存到: model/checkpoints\traditional_model.pkl
+2025-12-30 14:50:35,778 - INFO - 传统模型训练结果: {'accuracy': 0.945, 'classification_report': {'0': {'precision': 0.9783783783783784, 'recall': 0.9095477386934674, 'f1-score': 0.9427083333333334, 'support': 199.0}, '1': {'precision': 0.9162790697674419, 'recall': 0.9800995024875622, 'f1-score': 0.9471153846153845, 'support': 201.0}, 'accuracy': 0.945, 'macro avg': {'precision': 0.9473287240729101, 'recall': 0.9448236205905147, 'f1-score': 0.9449118589743589, 'support': 400.0}, 'weighted avg': {'precision': 0.9471734758013828, 'recall': 0.945, 'f1-score': 0.9449228766025641, 'support': 400.0}}}
+2025-12-30 14:50:35,778 - INFO - 开始训练大语言模型...
+2025-12-30 14:50:35,778 - INFO - 开始使用本地LLM模型进行钓鱼邮件检测...
+2025-12-30 14:50:35,909 - INFO - 训练样本数: 1600, 验证样本数: 400
+2025-12-30 14:50:35,909 - ERROR - 训练过程中出现错误: 'LLMTrainer' object has no attribute 'model'
+2025-12-30 14:57:21,414 - INFO - 开始执行钓鱼邮件检测模型训练
+2025-12-30 14:57:21,414 - INFO - 参数: Namespace(model_type='hybrid', dataset='human-generated', epochs=3, batch_size=16, learning_rate=2e-05, output_dir='model/checkpoints')
+2025-12-30 14:57:21,466 - INFO - 成功加载 human-generated 数据集
+2025-12-30 14:57:21,467 - INFO - 正常邮件数量: 1000, 钓鱼邮件数量: 1000
+2025-12-30 14:57:21,467 - INFO - 开始训练传统机器学习模型...
+2025-12-30 14:57:21,467 - INFO - 开始提取传统模型的特征...
+2025-12-30 14:57:22,069 - INFO - 特征提取完成，总样本数: 2000
+2025-12-30 14:57:22,069 - INFO - 特征维度: 19
+2025-12-30 14:57:22,070 - INFO - 开始训练传统机器学习模型...
+2025-12-30 14:57:22,346 - INFO - 传统模型训练完成，准确率: 0.9450
+2025-12-30 14:57:22,346 - INFO - 模型已保存到: model/checkpoints\traditional_model.pkl
+2025-12-30 14:57:22,346 - INFO - 传统模型训练结果: {'accuracy': 0.945, 'classification_report': {'0': {'precision': 0.9783783783783784, 'recall': 0.9095477386934674, 'f1-score': 0.9427083333333334, 'support': 199.0}, '1': {'precision': 0.9162790697674419, 'recall': 0.9800995024875622, 'f1-score': 0.9471153846153845, 'support': 201.0}, 'accuracy': 0.945, 'macro avg': {'precision': 0.9473287240729101, 'recall': 0.9448236205905147, 'f1-score': 0.9449118589743589, 'support': 400.0}, 'weighted avg': {'precision': 0.9471734758013828, 'recall': 0.945, 'f1-score': 0.9449228766025641, 'support': 400.0}}}
+2025-12-30 14:57:22,347 - INFO - 开始训练大语言模型...
+2025-12-30 14:57:22,347 - INFO - 开始使用本地LLM模型进行钓鱼邮件检测...
+2025-12-30 14:57:22,505 - INFO - 训练样本数: 1600, 验证样本数: 400
+2025-12-30 14:57:22,505 - ERROR - 训练过程中出现错误: 'LLMTrainer' object has no attribute 'model'
+2025-12-30 14:59:53,568 - INFO - 开始执行钓鱼邮件检测模型训练
+2025-12-30 14:59:53,568 - INFO - 参数: Namespace(model_type='hybrid', dataset='human-generated', epochs=3, batch_size=16, learning_rate=2e-05, output_dir='model/checkpoints')
+2025-12-30 14:59:53,620 - INFO - 成功加载 human-generated 数据集
+2025-12-30 14:59:53,620 - INFO - 正常邮件数量: 1000, 钓鱼邮件数量: 1000
+2025-12-30 14:59:53,621 - INFO - 开始训练传统机器学习模型...
+2025-12-30 14:59:53,621 - INFO - 开始提取传统模型的特征...
+2025-12-30 14:59:54,173 - INFO - 特征提取完成，总样本数: 2000
+2025-12-30 14:59:54,173 - INFO - 特征维度: 19
+2025-12-30 14:59:54,173 - INFO - 开始训练传统机器学习模型...
+2025-12-30 14:59:54,436 - INFO - 传统模型训练完成，准确率: 0.9450
+2025-12-30 14:59:54,437 - INFO - 模型已保存到: model/checkpoints\traditional_model.pkl
+2025-12-30 14:59:54,437 - INFO - 传统模型训练结果: {'accuracy': 0.945, 'classification_report': {'0': {'precision': 0.9783783783783784, 'recall': 0.9095477386934674, 'f1-score': 0.9427083333333334, 'support': 199.0}, '1': {'precision': 0.9162790697674419, 'recall': 0.9800995024875622, 'f1-score': 0.9471153846153845, 'support': 201.0}, 'accuracy': 0.945, 'macro avg': {'precision': 0.9473287240729101, 'recall': 0.9448236205905147, 'f1-score': 0.9449118589743589, 'support': 400.0}, 'weighted avg': {'precision': 0.9471734758013828, 'recall': 0.945, 'f1-score': 0.9449228766025641, 'support': 400.0}}}
+2025-12-30 14:59:54,437 - INFO - 开始训练大语言模型...
+2025-12-30 14:59:54,438 - INFO - 开始使用本地LLM模型进行钓鱼邮件检测...
+2025-12-30 14:59:54,583 - INFO - 训练样本数: 1600, 验证样本数: 400
+2025-12-30 14:59:54,583 - ERROR - 训练过程中出现错误: 'LLMTrainer' object has no attribute 'model'
+2025-12-30 16:16:02,175 - INFO - 开始执行钓鱼邮件检测模型训练
+2025-12-30 16:16:02,179 - INFO - 参数: Namespace(model_type='traditional', dataset='human-generated', output_dir='model/checkpoints')
+2025-12-30 16:16:02,252 - INFO - 成功加载 human-generated 数据集
+2025-12-30 16:16:02,252 - INFO - 正常邮件数量: 1000, 钓鱼邮件数量: 1000
+2025-12-30 16:16:02,253 - INFO - 开始训练传统机器学习模型...
+2025-12-30 16:16:02,253 - INFO - 开始提取传统模型的特征...
+2025-12-30 16:16:02,872 - INFO - 特征提取完成，总样本数: 2000
+2025-12-30 16:16:02,873 - INFO - 特征维度: 19
+2025-12-30 16:16:02,873 - INFO - 开始训练传统机器学习模型...
+2025-12-30 16:16:03,130 - INFO - 传统模型训练完成，准确率: 0.9450
+2025-12-30 16:16:03,130 - INFO - 模型已保存到: model/checkpoints\traditional_model.pkl
+2025-12-30 16:16:03,131 - INFO - 传统模型训练结果: {'accuracy': 0.945, 'classification_report': {'0': {'precision': 0.9783783783783784, 'recall': 0.9095477386934674, 'f1-score': 0.9427083333333334, 'support': 199.0}, '1': {'precision': 0.9162790697674419, 'recall': 0.9800995024875622, 'f1-score': 0.9471153846153845, 'support': 201.0}, 'accuracy': 0.945, 'macro avg': {'precision': 0.9473287240729101, 'recall': 0.9448236205905147, 'f1-score': 0.9449118589743589, 'support': 400.0}, 'weighted avg': {'precision': 0.9471734758013828, 'recall': 0.945, 'f1-score': 0.9449228766025641, 'support': 400.0}}}
+2025-12-30 16:16:03,131 - INFO - 模型训练流程完成！
+2025-12-30 16:17:34,697 - INFO - 开始执行钓鱼邮件检测模型训练
+2025-12-30 16:17:34,697 - INFO - 参数: Namespace(model_type='traditional', dataset='human-generated', output_dir='model/checkpoints')
+2025-12-30 16:17:34,750 - INFO - 成功加载 human-generated 数据集
+2025-12-30 16:17:34,750 - INFO - 正常邮件数量: 1000, 钓鱼邮件数量: 1000
+2025-12-30 16:17:34,751 - INFO - 开始训练传统机器学习模型...
+2025-12-30 16:17:34,751 - INFO - 开始提取传统模型的特征...
+2025-12-30 16:17:35,302 - INFO - 特征提取完成，总样本数: 2000
+2025-12-30 16:17:35,302 - INFO - 特征维度: 19
+2025-12-30 16:17:35,302 - INFO - 开始训练传统机器学习模型...
+2025-12-30 16:17:35,543 - INFO - 传统模型训练完成，准确率: 0.9450
+2025-12-30 16:17:35,543 - INFO - 模型已保存到: model/checkpoints\traditional_model.pkl
+2025-12-30 16:17:35,543 - INFO - 传统模型训练结果: {'accuracy': 0.945, 'classification_report': {'0': {'precision': 0.9783783783783784, 'recall': 0.9095477386934674, 'f1-score': 0.9427083333333334, 'support': 199.0}, '1': {'precision': 0.9162790697674419, 'recall': 0.9800995024875622, 'f1-score': 0.9471153846153845, 'support': 201.0}, 'accuracy': 0.945, 'macro avg': {'precision': 0.9473287240729101, 'recall': 0.9448236205905147, 'f1-score': 0.9449118589743589, 'support': 400.0}, 'weighted avg': {'precision': 0.9471734758013828, 'recall': 0.945, 'f1-score': 0.9449228766025641, 'support': 400.0}}}
+2025-12-30 16:17:35,544 - INFO - 模型训练流程完成！
+2025-12-31 11:43:58,063 - INFO - 开始执行钓鱼邮件检测模型训练
+2025-12-31 11:43:58,088 - INFO - 参数: Namespace(model_type='traditional', dataset='human-generated', output_dir='model/checkpoints')
+2025-12-31 11:43:58,147 - INFO - 成功加载 human-generated 数据集
+2025-12-31 11:43:58,148 - INFO - 正常邮件数量: 1000, 钓鱼邮件数量: 1000
+2025-12-31 11:43:58,148 - INFO - 开始训练传统机器学习模型...
+2025-12-31 11:43:58,148 - INFO - 开始提取传统模型的特征...
+2025-12-31 11:43:58,690 - INFO - 特征提取完成，总样本数: 2000
+2025-12-31 11:43:58,691 - INFO - 特征维度: 19
+2025-12-31 11:43:58,691 - INFO - 开始训练传统机器学习模型...
+2025-12-31 11:43:58,939 - INFO - 传统模型训练完成，准确率: 0.9450
+2025-12-31 11:43:58,939 - INFO - 模型已保存到: model/checkpoints\traditional_model.pkl
+2025-12-31 11:43:58,940 - INFO - 传统模型训练结果: {'accuracy': 0.945, 'classification_report': {'0': {'precision': 0.9783783783783784, 'recall': 0.9095477386934674, 'f1-score': 0.9427083333333334, 'support': 199.0}, '1': {'precision': 0.9162790697674419, 'recall': 0.9800995024875622, 'f1-score': 0.9471153846153845, 'support': 201.0}, 'accuracy': 0.945, 'macro avg': {'precision': 0.9473287240729101, 'recall': 0.9448236205905147, 'f1-score': 0.9449118589743589, 'support': 400.0}, 'weighted avg': {'precision': 0.9471734758013828, 'recall': 0.945, 'f1-score': 0.9449228766025641, 'support': 400.0}}}
+2025-12-31 11:43:58,940 - INFO - 模型训练流程完成！
+2025-12-31 11:44:03,487 - INFO - 开始执行钓鱼邮件检测模型训练
+2025-12-31 11:44:03,488 - INFO - 参数: Namespace(model_type='traditional', dataset='human-generated', output_dir='model/checkpoints')
+2025-12-31 11:44:03,540 - INFO - 成功加载 human-generated 数据集
+2025-12-31 11:44:03,540 - INFO - 正常邮件数量: 1000, 钓鱼邮件数量: 1000
+2025-12-31 11:44:03,541 - INFO - 开始训练传统机器学习模型...
+2025-12-31 11:44:03,541 - INFO - 开始提取传统模型的特征...
+2025-12-31 11:44:04,082 - INFO - 特征提取完成，总样本数: 2000
+2025-12-31 11:44:04,082 - INFO - 特征维度: 19
+2025-12-31 11:44:04,083 - INFO - 开始训练传统机器学习模型...
+2025-12-31 11:44:04,340 - INFO - 传统模型训练完成，准确率: 0.9450
+2025-12-31 11:44:04,340 - INFO - 模型已保存到: model/checkpoints\traditional_model.pkl
+2025-12-31 11:44:04,340 - INFO - 传统模型训练结果: {'accuracy': 0.945, 'classification_report': {'0': {'precision': 0.9783783783783784, 'recall': 0.9095477386934674, 'f1-score': 0.9427083333333334, 'support': 199.0}, '1': {'precision': 0.9162790697674419, 'recall': 0.9800995024875622, 'f1-score': 0.9471153846153845, 'support': 201.0}, 'accuracy': 0.945, 'macro avg': {'precision': 0.9473287240729101, 'recall': 0.9448236205905147, 'f1-score': 0.9449118589743589, 'support': 400.0}, 'weighted avg': {'precision': 0.9471734758013828, 'recall': 0.945, 'f1-score': 0.9449228766025641, 'support': 400.0}}}
+2025-12-31 11:44:04,341 - INFO - 模型训练流程完成！
+2025-12-31 11:44:08,651 - INFO - 开始执行钓鱼邮件检测模型训练
+2025-12-31 11:44:08,651 - INFO - 参数: Namespace(model_type='traditional', dataset='human-generated', output_dir='model/checkpoints')
+2025-12-31 11:44:08,704 - INFO - 成功加载 human-generated 数据集
+2025-12-31 11:44:08,704 - INFO - 正常邮件数量: 1000, 钓鱼邮件数量: 1000
+2025-12-31 11:44:08,705 - INFO - 开始训练传统机器学习模型...
+2025-12-31 11:44:08,705 - INFO - 开始提取传统模型的特征...
+2025-12-31 11:44:09,258 - INFO - 特征提取完成，总样本数: 2000
+2025-12-31 11:44:09,258 - INFO - 特征维度: 19
+2025-12-31 11:44:09,259 - INFO - 开始训练传统机器学习模型...
+2025-12-31 11:44:09,532 - INFO - 传统模型训练完成，准确率: 0.9450
+2025-12-31 11:44:09,532 - INFO - 模型已保存到: model/checkpoints\traditional_model.pkl
+2025-12-31 11:44:09,532 - INFO - 传统模型训练结果: {'accuracy': 0.945, 'classification_report': {'0': {'precision': 0.9783783783783784, 'recall': 0.9095477386934674, 'f1-score': 0.9427083333333334, 'support': 199.0}, '1': {'precision': 0.9162790697674419, 'recall': 0.9800995024875622, 'f1-score': 0.9471153846153845, 'support': 201.0}, 'accuracy': 0.945, 'macro avg': {'precision': 0.9473287240729101, 'recall': 0.9448236205905147, 'f1-score': 0.9449118589743589, 'support': 400.0}, 'weighted avg': {'precision': 0.9471734758013828, 'recall': 0.945, 'f1-score': 0.9449228766025641, 'support': 400.0}}}
+2025-12-31 11:44:09,533 - INFO - 模型训练流程完成！
+2025-12-31 14:11:46,565 - INFO - 开始执行钓鱼邮件检测模型训练
+2025-12-31 14:11:46,565 - INFO - 参数: Namespace(model_type='ensemble', dataset='human-generated', output_dir='model/checkpoints', balance_data=False)
+2025-12-31 14:11:46,621 - INFO - 成功加载 human-generated 数据集
+2025-12-31 14:11:46,621 - INFO - 正常邮件数量: 1000, 钓鱼邮件数量: 1000
+2025-12-31 14:11:46,621 - INFO - 开始训练ensemble模型...
+2025-12-31 14:11:46,621 - INFO - 开始提取传统模型的特征...
+2025-12-31 14:11:46,729 - ERROR - 训练过程中出现错误: 'float' object has no attribute 'lower'
+2025-12-31 14:15:31,643 - INFO - 开始执行钓鱼邮件检测模型训练
+2025-12-31 14:15:31,643 - INFO - 参数: Namespace(model_type='ensemble', dataset='human-generated', output_dir='model/checkpoints', balance_data=False)
+2025-12-31 14:15:31,716 - INFO - 成功加载 human-generated 数据集
+2025-12-31 14:15:31,717 - INFO - 正常邮件数量: 1000, 钓鱼邮件数量: 1000
+2025-12-31 14:15:31,718 - INFO - 开始训练ensemble模型...
+2025-12-31 14:15:31,718 - INFO - 开始提取传统模型的特征...
+2025-12-31 14:15:35,590 - ERROR - 训练过程中出现错误: 'float' object has no attribute 'lower'
+2025-12-31 14:27:22,811 - INFO - 开始执行钓鱼邮件检测模型训练
+2025-12-31 14:27:22,811 - INFO - 参数: Namespace(model_type='ensemble', dataset='human-generated', output_dir='model/checkpoints', balance_data=False)
+2025-12-31 14:27:22,858 - INFO - 成功加载 human-generated 数据集
+2025-12-31 14:27:22,859 - INFO - 正常邮件数量: 1000, 钓鱼邮件数量: 1000
+2025-12-31 14:27:22,859 - INFO - 开始训练ensemble模型...
+2025-12-31 14:27:22,859 - INFO - 开始提取传统模型的特征...
+2025-12-31 14:27:26,991 - INFO - 特征提取完成，总样本数: 2000
+2025-12-31 14:27:26,991 - INFO - 特征维度: 6594
+2025-12-31 14:27:26,991 - INFO - 特征列数: 6594
+2025-12-31 14:27:26,991 - INFO - 开始训练ensemble模型...
+2025-12-31 14:27:27,504 - ERROR - 训练过程中出现错误: Input X contains NaN.
+RandomForestClassifier does not accept missing values encoded as NaN natively. For supervised learning, you might want to consider sklearn.ensemble.HistGradientBoostingClassifier and Regressor which accept missing values encoded as NaNs natively. Alternatively, it is possible to preprocess the data, for instance by using an imputer transformer in a pipeline or drop samples with missing values. See https://scikit-learn.org/stable/modules/impute.html You can find a list of all estimators that handle NaN values at the following page: https://scikit-learn.org/stable/modules/impute.html#estimators-that-handle-nan-values
+2025-12-31 14:38:12,156 - INFO - 开始执行钓鱼邮件检测模型训练
+2025-12-31 14:38:12,156 - INFO - 参数: Namespace(model_type='ensemble', dataset='human-generated', output_dir='model/checkpoints', balance_data=False)
+2025-12-31 14:38:12,199 - INFO - 成功加载 human-generated 数据集
+2025-12-31 14:38:12,199 - INFO - 正常邮件数量: 1000, 钓鱼邮件数量: 1000
+2025-12-31 14:38:12,199 - INFO - 开始训练ensemble模型...
+2025-12-31 14:38:12,199 - INFO - 开始提取传统模型的特征...
+2025-12-31 14:38:16,344 - INFO - 特征提取完成，总样本数: 2000
+2025-12-31 14:38:16,344 - INFO - 特征维度: 6594
+2025-12-31 14:38:16,344 - INFO - 特征列数: 6594
+2025-12-31 14:38:16,354 - INFO - 开始训练ensemble模型...
+2025-12-31 14:38:16,852 - ERROR - 训练过程中出现错误: y contains 1 class after sample_weight trimmed classes with zero weights, while a minimum of 2 classes are required.
+2025-12-31 14:42:47,264 - INFO - 开始执行钓鱼邮件检测模型训练
+2025-12-31 14:42:47,264 - INFO - 参数: Namespace(model_type='ensemble', dataset='human-generated', output_dir='model/checkpoints', balance_data=False)
+2025-12-31 14:42:47,305 - INFO - 成功加载 human-generated 数据集
+2025-12-31 14:42:47,305 - INFO - 正常邮件数量: 1000, 钓鱼邮件数量: 1000
+2025-12-31 14:42:47,305 - INFO - 开始训练ensemble模型...
+2025-12-31 14:42:47,305 - INFO - 开始提取传统模型的特征...
+2025-12-31 14:42:51,472 - INFO - 特征提取完成，总样本数: 2000
+2025-12-31 14:42:51,472 - INFO - 特征维度: 6594
+2025-12-31 14:42:51,472 - INFO - 特征列数: 6594
+2025-12-31 14:42:51,480 - INFO - 开始训练ensemble模型...
+2025-12-31 14:42:51,508 - ERROR - 训练过程中出现错误: 训练数据中只包含一个类别: [0], 至少需要两个类别进行分类训练
+2025-12-31 14:52:53,218 - INFO - 开始执行钓鱼邮件检测模型训练
+2025-12-31 14:52:53,218 - INFO - 参数: Namespace(model_type='ensemble', dataset='human-generated', output_dir='model/checkpoints', balance_data=False)
+2025-12-31 14:52:53,265 - INFO - 成功加载 human-generated 数据集
+2025-12-31 14:52:53,265 - INFO - 正常邮件数量: 1000, 钓鱼邮件数量: 1000
+2025-12-31 14:52:53,265 - INFO - 开始训练ensemble模型...
+2025-12-31 14:52:53,266 - INFO - 开始提取传统模型的特征...
+2025-12-31 14:52:57,465 - INFO - 特征提取完成，总样本数: 2000
+2025-12-31 14:52:57,465 - INFO - 特征维度: 6594
+2025-12-31 14:52:57,465 - INFO - 特征列数: 6594
+2025-12-31 14:52:57,465 - INFO - 开始训练ensemble模型...
+2025-12-31 14:52:57,481 - ERROR - 训练过程中出现错误: 训练数据中只包含一个类别: [0], 至少需要两个类别进行分类训练
+2025-12-31 14:53:01,480 - INFO - 开始执行钓鱼邮件检测模型训练
+2025-12-31 14:53:01,480 - INFO - 参数: Namespace(model_type='ensemble', dataset='human-generated', output_dir='model/checkpoints', balance_data=False)
+2025-12-31 14:53:01,526 - INFO - 成功加载 human-generated 数据集
+2025-12-31 14:53:01,529 - INFO - 正常邮件数量: 1000, 钓鱼邮件数量: 1000
+2025-12-31 14:53:01,529 - INFO - 开始训练ensemble模型...
+2025-12-31 14:53:01,529 - INFO - 开始提取传统模型的特征...
+2025-12-31 14:53:05,628 - INFO - 特征提取完成，总样本数: 2000
+2025-12-31 14:53:05,628 - INFO - 特征维度: 6594
+2025-12-31 14:53:05,628 - INFO - 特征列数: 6594
+2025-12-31 14:53:05,644 - INFO - 开始训练ensemble模型...
+2025-12-31 14:53:05,670 - ERROR - 训练过程中出现错误: 训练数据中只包含一个类别: [0], 至少需要两个类别进行分类训练
+2025-12-31 14:56:47,774 - INFO - 开始执行钓鱼邮件检测模型训练
+2025-12-31 14:56:47,774 - INFO - 参数: Namespace(model_type='ensemble', dataset='human-generated', output_dir='model/checkpoints', balance_data=False)
+2025-12-31 14:56:47,822 - INFO - 成功加载 human-generated 数据集
+2025-12-31 14:56:47,822 - INFO - 正常邮件数量: 1000, 钓鱼邮件数量: 1000
+2025-12-31 14:56:47,822 - INFO - 开始训练ensemble模型...
+2025-12-31 14:56:47,822 - INFO - 开始提取传统模型的特征...
+2025-12-31 14:56:51,965 - INFO - 特征提取完成，总样本数: 2000
+2025-12-31 14:56:51,965 - INFO - 特征维度: 6594
+2025-12-31 14:56:51,965 - INFO - 特征列数: 6594
+2025-12-31 14:56:51,965 - INFO - 开始训练ensemble模型...
+2025-12-31 14:56:52,001 - ERROR - 训练过程中出现错误: 训练数据中只包含一个类别: [0], 至少需要两个类别进行分类训练
